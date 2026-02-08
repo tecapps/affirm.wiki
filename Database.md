@@ -1,3 +1,3 @@
 ## Authentication
 
-Using [the `secrets` repo](), open up `secrets.yaml`.
+Using [the `secrets` repo](Secrets), open up `secrets.yaml`.
