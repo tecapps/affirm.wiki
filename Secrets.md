@@ -1,4 +1,4 @@
-## Get the `secrets` repo
+## Repository
 
 Clone `git@github.com:tecapps/secrets.git`.
 
