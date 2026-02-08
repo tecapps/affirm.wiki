@@ -27,7 +27,7 @@ graph TB
 ## Migration Lifecycle
 
 ```mermaid
-flowchart LR
+flowchart TB
     A[Edit schema.ts] --> B[db:generate]
     B --> C[.sql migration file]
     C --> D[db:migrate:local]
