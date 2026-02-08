@@ -1,3 +1,5 @@
+## Use `ed25519`
+
 Generate an `ed25519` SSH key.
 
 ```bash
