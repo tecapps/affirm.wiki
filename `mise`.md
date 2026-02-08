@@ -1,3 +1,5 @@
+## Installer
+
 On macOS, Linux, or Windows via WSL2:
 
 ```bash
