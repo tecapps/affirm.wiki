@@ -19,7 +19,7 @@ graph TB
         PROD_D1 --> PROD_DB[(affirm D1)]
     end
 
-    DEV -.->|"db:migrate:local"| LOCAL_DB
+    DEV -.->|"db:migrate"| LOCAL_DB
     CI_STG[staging branch push] -.->|"db:migrate:staging"| STG_DB
     CI_PROD[main branch push] -.->|"db:migrate:prod"| PROD_DB
 ```
@@ -30,7 +30,7 @@ graph TB
 flowchart TB
     A[Edit schema.ts] --> B[db:generate]
     B --> C[.sql migration file]
-    C --> D[db:migrate:local]
+    C --> D[db:migrate]
     D --> E{Test locally}
     E -->|Pass| F[Push to staging branch]
     F --> G[CI: db:migrate:staging]
@@ -44,7 +44,7 @@ flowchart TB
 | Command                      | What it does                                           |
 | ---------------------------- | ------------------------------------------------------ |
 | `bun run db:generate`        | Compare schema to snapshots, produce `.sql` migration  |
-| `bun run db:migrate:local`   | Apply migrations to local MiniFlare D1                 |
+| `bun run db:migrate`         | Apply migrations to local MiniFlare D1                 |
 | `bun run db:migrate:staging` | Apply migrations to staging D1 (remote)                |
 | `bun run db:migrate:prod`    | Apply migrations to production D1 (remote)             |
 | `bun run db:push:staging`    | Push schema directly to staging (no migration file)    |
@@ -68,7 +68,7 @@ flowchart TB
 4. Apply locally and test:
 
    ```bash
-   bun run db:migrate:local
+   bun run db:migrate
    bun dev
    ```
 
