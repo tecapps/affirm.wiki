@@ -1,3 +1,3 @@
-Welcome to the affirm wiki!
+# `affirm`
 
-[Database](Database) | [mise](mise) | [Secrets](Secrets) | [SSH](SSH) | [Windows](Windows)
+Welcome to the affirm wiki!
