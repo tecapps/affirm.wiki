@@ -41,4 +41,4 @@ against `staging`, with up to 100 open at a time.
 
 ## Code owners
 
-`.github/CODEOWNERS` assigns every file to `@daveio`, so that account is requested as a reviewer on every pull request.
+`.github/CODEOWNERS` assigns every file to `@synmux`, so that account is requested as a reviewer on every pull request.
